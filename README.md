@@ -45,7 +45,7 @@ python -m pip install -r backend\requirements.txt
 python3 -m venv venv
 source venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -r backend/requirements.txt
+python -m pip install -r backend/requirements-ai.txt
 ```
 
 Install the frontend dependencies:
@@ -63,7 +63,7 @@ Copy `backend/.env.example` to `backend/.env` when local configuration is needed
 Run the backend from the project root after activating `venv`:
 
 ```bash
-uvicorn app.main:app --reload --app-dir backend
+python -m uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
 The API is at <http://127.0.0.1:8000>. Interactive API documentation is at <http://127.0.0.1:8000/docs> (OpenAPI JSON: <http://127.0.0.1:8000/openapi.json>).
@@ -82,7 +82,6 @@ Vite prints the local frontend URL (normally <http://localhost:5173>). The backe
 These are intentionally not installed by the base setup. Activate `venv` and run the relevant command from the project root when needed:
 
 ```bash
-python -m pip install -r backend/requirements-ai.txt
 python -m pip install -r backend/requirements-geospatial.txt
 python -m pip install -r backend/requirements-agents.txt
 ```
