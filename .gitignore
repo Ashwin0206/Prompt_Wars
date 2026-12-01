@@ -1,0 +1,36 @@
+# Python
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment and secrets
+.env
+.venv/
+venv/
+venv-*/
+
+# JavaScript
+node_modules/
+dist/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated and temporary files
+*.tmp
+*.temp
+*.log
+.pytest_cache/
+.ruff_cache/
+outputs/
+uploads/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
